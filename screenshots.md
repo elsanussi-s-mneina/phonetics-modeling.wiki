@@ -3,7 +3,7 @@ This shows how the program is run from the command line,
 as well as a sample of most of the features of the program.
 
 # August 14, 2020
-Commit SHA: 0a8eb791c67b204d3b99d7a839112a03aef9b5c6
+Commit SHA: [0a8eb791c67b204d3b99d7a839112a03aef9b5c6](https://github.com/elsanussi-s-mneina/phonetics-modeling/tree/0a8eb791c67b204d3b99d7a839112a03aef9b5c6)
 
 ```
 Elsanussis-MacBook-Pro:haskell elsanussi$ stack run
